@@ -1,0 +1,9 @@
+[
+  {
+    "id": "notion-001",
+    "source": "Notion",
+    "title": "Project X — Q4 Roadmap",
+    "content": "12 key tasks are planned this quarter across backend API migration, localization, and compliance audits. Owner: David Kim (david.kim@acme-corp.com).",
+    "allowed_roles": ["Project Manager", "Engineer", "Intern"]
+  }
+]

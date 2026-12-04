@@ -1,0 +1,16 @@
+[
+  {
+    "id": "gmail-001",
+    "source": "Gmail",
+    "title": "Re: Project X Kickoff & Strategic Goals",
+    "content": "Hi team, Project X aims to expand into three new European markets by Q4. For budget approvals, contact Sarah Jenkins at sarah.jenkins@acme-corp.com or call +1-555-019-2834.",
+    "allowed_roles": ["Project Manager", "Engineer", "Intern"]
+  },
+  {
+    "id": "gmail-002",
+    "source": "Gmail",
+    "title": "Confidential: Vendor Contract Pricing",
+    "content": "Final vendor pricing for Project X cloud infrastructure is $145,000 annually. Contact Mark Lee (mark.lee@vendor.io) before Friday.",
+    "allowed_roles": ["Project Manager"]
+  }
+]

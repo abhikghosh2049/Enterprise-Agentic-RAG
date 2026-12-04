@@ -1,0 +1,16 @@
+[
+  {
+    "id": "jira-101",
+    "source": "Jira",
+    "title": "PROJ-101: Deadline Updates",
+    "content": "Two deadlines were updated last week: the beta release moved from Nov 15 to Nov 29, and security sign-off moved to Dec 5.",
+    "allowed_roles": ["Project Manager", "Engineer"]
+  },
+  {
+    "id": "jira-102",
+    "source": "Jira",
+    "title": "PROJ-102: Active Blockers",
+    "content": "Blocker reported: OAuth sandbox credentials from the payment partner are still pending, delaying checkout integration testing.",
+    "allowed_roles": ["Project Manager", "Engineer"]
+  }
+]
